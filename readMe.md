@@ -36,3 +36,16 @@
 \*\* A próxima atualização contará com a implementação de exclusão e edição de livros
 
 \*\* Viu um erro ou conhece uma melhoria para o código? entre em contato e me dê o seu feedback ou sugestão.
+
+## Atualizações
+
+# Código
+
+- separação de ações, cada uma em um método próprio
+- adição de um menu básico para organizar o cadastro
+
+# Funcionalidades
+
+- cadastrar livro
+- exibir livros sem finalizar o programa
+
